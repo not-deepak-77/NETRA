@@ -87,15 +87,15 @@ nav a:hover {
 .page p{
     color:white
 }
-.kpi_grid{
+.kpi-grid{
     display:grid;
     grid-template-colums:repeat(4,1fr);
     gap:16px;
     margin-bottom:30px;
-
-    .pi-card, .panel{
-        background:blue
-        border: 1px solid white
+}
+    .kpi-card,.panel{
+        background:blue;
+        border:1px solid white;
     border-radius:12px;
   }
 
@@ -105,12 +105,11 @@ nav a:hover {
   }
 
   .kpi-card:hover{
-    border-color:grey
+    border-color:grey;
     transform: translateY(-3px);
   }
-
 .kpi-card span{
-    color:blue
+    color:blue;
     font-size:10px;
     letter-spacing:1px;
     font-weight:bold;
@@ -120,5 +119,24 @@ nav a:hover {
     font-size:29px;
     margin:14px 0 8px;
 }
-.kpi-card
+.section-heading{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+.section-heading h2{
+    font-size:26px;
+    margin-bottom:8px;
+}
+.section-heading p{
+    colour:black;
+}
+.live-tag{
+    color: light red;
+    background:black;
+    padding:9px 13px;
+    border-radius:20px;
+    font-size:11px;
+    white-space:nowrap;
 }
